@@ -28,6 +28,49 @@ PharmaSmart AI analyses historical pharmaceutical inventory data to support oper
 > [!NOTE]
 > This project uses **synthetic data** for academic and portfolio demonstration. Results are not validated against real pharmaceutical operations.
 
+
+## 🏗️ System Architecture
+
+The PharmaSmart AI workflow follows an end-to-end machine learning pipeline, from raw inventory data to predictive insights and an interactive dashboard.
+
+```mermaid
+flowchart TD
+    A["Raw Pharmaceutical Inventory Data<br/>9 CSV source files"] --> B["Phase 1: Project Setup<br/>Environment & source validation"]
+
+    B --> C["Phase 2: Data Quality Assessment<br/>Schema, missing values, duplicates & anomalies"]
+
+    C --> D["Phase 3: Exploratory Data Analysis<br/>Inventory, demand, stockouts & supplier analysis"]
+
+    D --> E["Phase 4: Feature Engineering<br/>Lag features, rolling features & chronological split"]
+
+    E --> F["Phase 5: Model Training & Validation"]
+
+    F --> G1["Stockout Classification<br/>Random Forest"]
+    F --> G2["Unfulfilled Demand Regression<br/>Random Forest"]
+    F --> G3["Next-Day Demand Regression<br/>Extra Trees"]
+
+    G1 --> H["Phase 6: Final Model Evaluation<br/>Untouched chronological test data"]
+    G2 --> H
+    G3 --> H
+
+    H --> I["Saved Models & Evaluation Reports"]
+
+    I --> J["Phase 7: Streamlit Dashboard<br/>Interactive inventory analytics"]
+
+    J --> K["Decision-Support Insights<br/>Stockout risk & demand forecasts"]
+
+    L["Phase 8: Final Project Audit<br/>Structural, data & model checks"] -.-> B
+    L -.-> E
+    L -.-> I
+    L -.-> J
+
+    style A fill:#DCEBFF,stroke:#2563EB,color:#172554
+    style J fill:#D1FAE5,stroke:#059669,color:#064E3B
+    style K fill:#FEF3C7,stroke:#D97706,color:#78350F
+    style L fill:#F3E8FF,stroke:#9333EA,color:#581C87
+```
+
+
 ## 🎯 Business Problem
 
 | Challenge | Analytical approach |
