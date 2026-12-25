@@ -33,42 +33,43 @@ PharmaSmart AI analyses historical pharmaceutical inventory data to support oper
 
 The PharmaSmart AI workflow follows an end-to-end machine learning pipeline, from raw inventory data to predictive insights and an interactive dashboard.
 
+
 ```mermaid
-flowchart TD
-    A["Raw Pharmaceutical Inventory Data<br/>9 CSV source files"] --> B["Phase 1: Project Setup<br/>Environment & source validation"]
+flowchart LR
+    A["Raw Inventory Data<br/>9 CSV Files"] --> B["Phase 1<br/>Setup & Validation"]
+    B --> C["Phase 2<br/>Data Quality"]
+    C --> D["Phase 3<br/>Exploratory Analysis"]
+    D --> E["Phase 4<br/>Feature Engineering<br/>Chronological Split"]
+    E --> F["Phase 5<br/>Model Training"]
 
-    B --> C["Phase 2: Data Quality Assessment<br/>Schema, missing values, duplicates & anomalies"]
+    F --> G1["Stockout Risk<br/>Random Forest"]
+    F --> G2["Unfulfilled Demand<br/>Random Forest"]
+    F --> G3["Demand Forecast<br/>Extra Trees"]
 
-    C --> D["Phase 3: Exploratory Data Analysis<br/>Inventory, demand, stockouts & supplier analysis"]
-
-    D --> E["Phase 4: Feature Engineering<br/>Lag features, rolling features & chronological split"]
-
-    E --> F["Phase 5: Model Training & Validation"]
-
-    F --> G1["Stockout Classification<br/>Random Forest"]
-    F --> G2["Unfulfilled Demand Regression<br/>Random Forest"]
-    F --> G3["Next-Day Demand Regression<br/>Extra Trees"]
-
-    G1 --> H["Phase 6: Final Model Evaluation<br/>Untouched chronological test data"]
+    G1 --> H["Phase 6<br/>Final Test Evaluation"]
     G2 --> H
     G3 --> H
 
-    H --> I["Saved Models & Evaluation Reports"]
+    H --> I["Saved Models<br/>& Evaluation Reports"]
+    I --> J["Phase 7<br/>Streamlit Dashboard"]
+    J --> K["Decision-Support<br/>Inventory Insights"]
 
-    I --> J["Phase 7: Streamlit Dashboard<br/>Interactive inventory analytics"]
-
-    J --> K["Decision-Support Insights<br/>Stockout risk & demand forecasts"]
-
-    L["Phase 8: Final Project Audit<br/>Structural, data & model checks"] -.-> B
-    L -.-> E
-    L -.-> I
+    L["Phase 8<br/>Final Project Audit"] -.-> H
     L -.-> J
 
-    style A fill:#DCEBFF,stroke:#2563EB,color:#172554
-    style J fill:#D1FAE5,stroke:#059669,color:#064E3B
-    style K fill:#FEF3C7,stroke:#D97706,color:#78350F
-    style L fill:#F3E8FF,stroke:#9333EA,color:#581C87
+    classDef data fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
+    classDef process fill:#E0F2FE,stroke:#0284C7,color:#0C4A6E
+    classDef model fill:#F3E8FF,stroke:#9333EA,color:#581C87
+    classDef dashboard fill:#D1FAE5,stroke:#059669,color:#064E3B
+    classDef audit fill:#FEF3C7,stroke:#D97706,color:#78350F
+
+    class A data
+    class B,C,D,E,F,H,I process
+    class G1,G2,G3 model
+    class J,K dashboard
+    class L audit
 ```
+
 
 
 ## 🎯 Business Problem
