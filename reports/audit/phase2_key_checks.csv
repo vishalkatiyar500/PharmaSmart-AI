@@ -1,0 +1,18 @@
+check,rows_tested,violations,null_key_rows,duplicate_key_rows,passed
+dim_calendar.csv primary key,731,0,0,0,True
+dim_sku.csv primary key,60,0,0,0,True
+dim_supplier.csv primary key,8,0,0,0,True
+dim_warehouse.csv primary key,5,0,0,0,True
+dim_sku_warehouse.csv primary key,300,0,0,0,True
+fact_events.csv primary key,60,0,0,0,True
+fact_inventory_daily.csv primary key,219300,0,0,0,True
+fact_purchase_orders.csv primary key,7612,0,0,0,True
+inventory -> sku_warehouse,219300,0,0,0,True
+inventory -> warehouse,219300,0,0,0,True
+inventory -> sku,219300,0,0,0,True
+inventory -> supplier,219300,0,0,0,True
+inventory -> calendar,219300,0,0,0,True
+purchase_orders -> sku_warehouse,7612,0,0,0,True
+purchase_orders -> supplier,7612,0,0,0,True
+purchase_orders -> warehouse,7612,0,0,0,True
+purchase_orders -> sku,7612,0,0,0,True

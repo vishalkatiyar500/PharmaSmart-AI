@@ -1,0 +1,4 @@
+task,target,rows,features,target_min,target_max,target_mean,positive_rate
+stockout,target_next_day_stockout,219000,65,0.0,1.0,0.013689497716894978,0.013689497716894978
+unfulfilled_demand,target_next_day_unfulfilled_qty,219000,65,0.0,5608.0,6.337748858447489,
+next_day_demand,target_next_day_demand_qty,219000,65,0.0,10691.0,370.10366666666664,

@@ -1,0 +1,16 @@
+metric,value,unit
+Inventory records,219300.0,records
+Unique SKUs,60.0,SKUs
+Unique warehouses,5.0,warehouses
+Unique SKU-warehouse combinations,300.0,combinations
+Total demand,81170785.0,units
+Total issued,79782818.0,units
+Total unfulfilled demand,1387967.0,units
+Overall fill rate,0.9829006581616773,ratio
+Stockout record rate,0.01367077063383493,ratio
+Average closing stock,9705.382348381212,units
+Total inventory value,26662262694.43999,INR
+Total sales value,1289493075.7299998,INR
+Total COGS,1056172002.5300002,INR
+Total write-off value,8421171.440000001,INR
+Total holding cost,16070405.969999997,INR

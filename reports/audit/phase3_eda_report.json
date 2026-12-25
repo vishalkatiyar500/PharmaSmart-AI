@@ -1,0 +1,20 @@
+{
+  "project": "PharmaSmart AI",
+  "phase": 3,
+  "generated_at_utc": "2026-12-18T09:34:21.284447+00:00",
+  "source_directory": "C:\\Users\\Asus\\OneDrive\\Documents\\PharmaSmart_AI\\data\\processed",
+  "inventory_rows": 219300,
+  "date_start": "2024-01-01",
+  "date_end": "2025-12-31",
+  "total_demand_units": 81170785.0,
+  "total_issued_units": 79782818.0,
+  "total_unfulfilled_units": 1387967.0,
+  "overall_fill_rate": 0.9829006581616773,
+  "stockout_record_rate": 0.01367077063383493,
+  "top_demand_category": "Cardiovascular",
+  "highest_stockout_rate_warehouse": "Kolkata DC",
+  "highest_stockout_rate_warehouse_value": 0.014409484724122207,
+  "highest_late_share_supplier": "Apex Lifesciences",
+  "highest_late_share_supplier_value": 0.4751219512195122,
+  "caution": "Descriptive analysis only; observed associations are not causal findings."
+}

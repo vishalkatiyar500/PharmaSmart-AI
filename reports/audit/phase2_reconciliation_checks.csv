@@ -1,0 +1,5 @@
+check,rows_tested,failed_rows,pass_rate_pct,details
+inventory stock balance,219300,0,100.0,closing_stock = opening_stock + receipts_qty - issued_qty - expiry writeoff - cold-chain loss
+demand fulfilment balance,219300,0,100.0,demand_qty = issued_qty + unfulfilled_qty
+stockout flag consistency,219300,0,100.0,stockout_flag should equal 1 when unfulfilled_qty > 0
+purchase order quantity balance,7485,0,100.0,ordered_qty = received_qty + short_shipped_qty

@@ -1,0 +1,37 @@
+{
+  "phase": 5,
+  "generated_at_utc": "2026-12-18T11:21:29.960707+00:00",
+  "sklearn_version": "1.7.2",
+  "selection_data": "validation only",
+  "test_data_accessed": false,
+  "random_state": 42,
+  "max_train_rows": 40000,
+  "expected_predictors_per_task": 65,
+  "prediction_contract": "end_of_day_T_to_next_calendar_day_T_plus_1",
+  "selections": [
+    {
+      "task": "stockout",
+      "selected_model": "RandomForest",
+      "selection_metric": "validation PR-AUC",
+      "validation_score": 0.713461014909439,
+      "features": 65,
+      "threshold": 0.8415151515151514
+    },
+    {
+      "task": "unfulfilled_demand",
+      "selected_model": "RandomForest",
+      "selection_metric": "validation MAE",
+      "validation_score": 4.5050675568288305,
+      "features": 65,
+      "threshold": null
+    },
+    {
+      "task": "next_day_demand",
+      "selected_model": "ExtraTrees",
+      "selection_metric": "validation MAE",
+      "validation_score": 154.34697556131295,
+      "features": 65,
+      "threshold": null
+    }
+  ]
+}

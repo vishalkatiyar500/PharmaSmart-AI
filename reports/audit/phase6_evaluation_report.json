@@ -1,0 +1,66 @@
+{
+  "project": "PharmaSmart AI",
+  "phase": 6,
+  "generated_at_utc": "2026-12-18T11:27:08.141813+00:00",
+  "sklearn_version": "1.7.2",
+  "evaluation_protocol": "Frozen Phase 5 pipelines evaluated once on Phase 4 chronological test sets; no fitting, feature selection, model selection, or threshold tuning.",
+  "expected_predictors_per_task": 65,
+  "prediction_contract": "end_of_day_T_to_next_calendar_day_T_plus_1",
+  "test_data_accessed_only_in_phase_6": true,
+  "results": [
+    {
+      "task": "stockout",
+      "selected_model": "RandomForest",
+      "test_rows": 33000,
+      "threshold": 0.8415151515151514,
+      "accuracy": 0.9918484848484849,
+      "precision": 0.6395348837209303,
+      "recall": 0.8810068649885584,
+      "f1": 0.7410972088546679,
+      "pr_auc": 0.7141779509671509,
+      "roc_auc": 0.9965810334496109,
+      "balanced_accuracy": 0.9371714299146643,
+      "specificity": 0.9933359948407702,
+      "brier_score": 0.010247192616892307,
+      "true_negative": 32346,
+      "false_positive": 217,
+      "false_negative": 52,
+      "true_positive": 385,
+      "positive_rate": 0.013242424242424243
+    },
+    {
+      "task": "unfulfilled_demand",
+      "selected_model": "RandomForest",
+      "test_rows": 33000,
+      "mae": 5.501977669665571,
+      "rmse": 61.114919516461136,
+      "r2": 0.5025630152503842,
+      "mean_error_pred_minus_actual": -0.5861015823116075,
+      "baseline_train_mean": 6.50978431372549,
+      "baseline_mae": 12.9759612798574,
+      "mae_improvement_vs_baseline_pct": 57.598689214599474
+    },
+    {
+      "task": "next_day_demand",
+      "selected_model": "ExtraTrees",
+      "test_rows": 33000,
+      "mae": 156.36015220792805,
+      "rmse": 300.8205498734476,
+      "r2": 0.6748265150247688,
+      "mean_error_pred_minus_actual": -4.877940953728787,
+      "baseline_train_mean": 362.51727450980394,
+      "baseline_mae": 353.58701129411764,
+      "mae_improvement_vs_baseline_pct": 55.77887557700305
+    }
+  ],
+  "feature_importance_files": [
+    "phase6_feature_importance_stockout.csv",
+    "phase6_feature_importance_unfulfilled_demand.csv",
+    "phase6_feature_importance_next_day_demand.csv"
+  ],
+  "limitations": [
+    "Source data is simulated and does not establish real-world operational performance.",
+    "Impurity-based feature importance can be biased and is not causal.",
+    "The test-set mean baseline is computed from training targets only."
+  ]
+}

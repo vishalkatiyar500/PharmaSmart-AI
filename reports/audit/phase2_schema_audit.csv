@@ -1,0 +1,10 @@
+table,expected_columns,observed_columns,missing_columns,extra_columns,schema_pass
+data_dictionary.csv,6,6,,,True
+dim_calendar.csv,13,13,,,True
+dim_sku.csv,16,16,,,True
+dim_supplier.csv,6,6,,,True
+dim_warehouse.csv,10,10,,,True
+dim_sku_warehouse.csv,14,14,,,True
+fact_events.csv,12,12,,,True
+fact_inventory_daily.csv,49,49,,,True
+fact_purchase_orders.csv,22,22,,,True

@@ -1,0 +1,90 @@
+area,check,status,severity,detail
+stockout,train target exists,PASS,INFO,"target_next_day_stockout present; rows=153,000"
+stockout,train date coverage,INFO,INFO,"2024-01-01 to 2025-05-24; rows=153,000"
+stockout,train invalid dates,PASS,INFO,0 invalid dates
+stockout,train duplicate date/entity rows,PASS,INFO,0 duplicates
+stockout,train stockout positives,INFO,INFO,"2,112 / 153,000; rate=1.3804%"
+stockout,validation target exists,PASS,INFO,"target_next_day_stockout present; rows=33,000"
+stockout,validation date coverage,INFO,INFO,"2025-05-25 to 2025-09-11; rows=33,000"
+stockout,validation invalid dates,PASS,INFO,0 invalid dates
+stockout,validation duplicate date/entity rows,PASS,INFO,0 duplicates
+stockout,validation stockout positives,INFO,INFO,"449 / 33,000; rate=1.3606%"
+stockout,test target exists,PASS,INFO,"target_next_day_stockout present; rows=33,000"
+stockout,test date coverage,INFO,INFO,"2025-09-12 to 2025-12-30; rows=33,000"
+stockout,test invalid dates,PASS,INFO,0 invalid dates
+stockout,test duplicate date/entity rows,PASS,INFO,0 duplicates
+stockout,test stockout positives,INFO,INFO,"437 / 33,000; rate=1.3242%"
+stockout,chronological split ordering,PASS,INFO,train=2024-01-01..2025-05-24; validation=2025-05-25..2025-09-11; test=2025-09-12..2025-12-30
+stockout,model artifact schema,PASS,INFO,model=RandomForest; features=65
+stockout,65-feature Phase 4 contract,PASS,INFO,Expected 65; found 65
+stockout,unique model feature names,PASS,INFO,65 unique feature names
+stockout,model target contract,PASS,INFO,target_next_day_stockout
+stockout,suspicious predictor names,WARN,HIGH,"Review manually: ['issued_qty', 'unfulfilled_qty', 'closing_stock', 'stockout_flag', 'service_level_target']"
+stockout,train feature schema,PASS,INFO,All model features present
+stockout,validation feature schema,PASS,INFO,All model features present
+stockout,test feature schema,PASS,INFO,All model features present
+stockout,train/test date-entity overlap,PASS,INFO,"0 shared (date, sku_wh_key) keys"
+unfulfilled_demand,train target exists,PASS,INFO,"target_next_day_unfulfilled_qty present; rows=153,000"
+unfulfilled_demand,train date coverage,INFO,INFO,"2024-01-01 to 2025-05-24; rows=153,000"
+unfulfilled_demand,train invalid dates,PASS,INFO,0 invalid dates
+unfulfilled_demand,train duplicate date/entity rows,PASS,INFO,0 duplicates
+unfulfilled_demand,validation target exists,PASS,INFO,"target_next_day_unfulfilled_qty present; rows=33,000"
+unfulfilled_demand,validation date coverage,INFO,INFO,"2025-05-25 to 2025-09-11; rows=33,000"
+unfulfilled_demand,validation invalid dates,PASS,INFO,0 invalid dates
+unfulfilled_demand,validation duplicate date/entity rows,PASS,INFO,0 duplicates
+unfulfilled_demand,test target exists,PASS,INFO,"target_next_day_unfulfilled_qty present; rows=33,000"
+unfulfilled_demand,test date coverage,INFO,INFO,"2025-09-12 to 2025-12-30; rows=33,000"
+unfulfilled_demand,test invalid dates,PASS,INFO,0 invalid dates
+unfulfilled_demand,test duplicate date/entity rows,PASS,INFO,0 duplicates
+unfulfilled_demand,chronological split ordering,PASS,INFO,train=2024-01-01..2025-05-24; validation=2025-05-25..2025-09-11; test=2025-09-12..2025-12-30
+unfulfilled_demand,model artifact schema,PASS,INFO,model=RandomForest; features=65
+unfulfilled_demand,65-feature Phase 4 contract,PASS,INFO,Expected 65; found 65
+unfulfilled_demand,unique model feature names,PASS,INFO,65 unique feature names
+unfulfilled_demand,model target contract,PASS,INFO,target_next_day_unfulfilled_qty
+unfulfilled_demand,suspicious predictor names,WARN,HIGH,"Review manually: ['issued_qty', 'unfulfilled_qty', 'closing_stock', 'stockout_flag', 'service_level_target']"
+unfulfilled_demand,train feature schema,PASS,INFO,All model features present
+unfulfilled_demand,validation feature schema,PASS,INFO,All model features present
+unfulfilled_demand,test feature schema,PASS,INFO,All model features present
+unfulfilled_demand,train/test date-entity overlap,PASS,INFO,"0 shared (date, sku_wh_key) keys"
+next_day_demand,train target exists,PASS,INFO,"target_next_day_demand_qty present; rows=153,000"
+next_day_demand,train date coverage,INFO,INFO,"2024-01-01 to 2025-05-24; rows=153,000"
+next_day_demand,train invalid dates,PASS,INFO,0 invalid dates
+next_day_demand,train duplicate date/entity rows,PASS,INFO,0 duplicates
+next_day_demand,validation target exists,PASS,INFO,"target_next_day_demand_qty present; rows=33,000"
+next_day_demand,validation date coverage,INFO,INFO,"2025-05-25 to 2025-09-11; rows=33,000"
+next_day_demand,validation invalid dates,PASS,INFO,0 invalid dates
+next_day_demand,validation duplicate date/entity rows,PASS,INFO,0 duplicates
+next_day_demand,test target exists,PASS,INFO,"target_next_day_demand_qty present; rows=33,000"
+next_day_demand,test date coverage,INFO,INFO,"2025-09-12 to 2025-12-30; rows=33,000"
+next_day_demand,test invalid dates,PASS,INFO,0 invalid dates
+next_day_demand,test duplicate date/entity rows,PASS,INFO,0 duplicates
+next_day_demand,chronological split ordering,PASS,INFO,train=2024-01-01..2025-05-24; validation=2025-05-25..2025-09-11; test=2025-09-12..2025-12-30
+next_day_demand,model artifact schema,PASS,INFO,model=ExtraTrees; features=65
+next_day_demand,65-feature Phase 4 contract,PASS,INFO,Expected 65; found 65
+next_day_demand,unique model feature names,PASS,INFO,65 unique feature names
+next_day_demand,model target contract,PASS,INFO,target_next_day_demand_qty
+next_day_demand,suspicious predictor names,WARN,HIGH,"Review manually: ['issued_qty', 'unfulfilled_qty', 'closing_stock', 'stockout_flag', 'service_level_target']"
+next_day_demand,train feature schema,PASS,INFO,All model features present
+next_day_demand,validation feature schema,PASS,INFO,All model features present
+next_day_demand,test feature schema,PASS,INFO,All model features present
+next_day_demand,train/test date-entity overlap,PASS,INFO,"0 shared (date, sku_wh_key) keys"
+Phase 6,test metrics file,PASS,INFO,3 task rows
+Phase 6,three expected evaluation tasks,PASS,INFO,"Expected ['next_day_demand', 'stockout', 'unfulfilled_demand']; found ['next_day_demand', 'stockout', 'unfulfilled_demand']"
+stockout,independent test row count,PASS,INFO,test_rows=33000
+stockout,classification metric completeness and range,PASS,INFO,PR-AUC=0.7141779509671509; precision=0.6395348837209303; recall=0.8810068649885584
+stockout,stockout threshold in valid range,PASS,INFO,Phase 6 threshold=0.841515
+stockout,Phase 5 / Phase 6 threshold alignment,PASS,INFO,Phase 5 artifact=0.841515; Phase 6 metrics=0.841515
+unfulfilled_demand,independent test row count,PASS,INFO,test_rows=33000
+unfulfilled_demand,regression metrics and baseline comparison,PASS,INFO,MAE=5.501977669665571; baseline MAE=12.9759612798574; R²=0.5025630152503842
+next_day_demand,independent test row count,PASS,INFO,test_rows=33000
+next_day_demand,regression metrics and baseline comparison,PASS,INFO,MAE=156.36015220792805; baseline MAE=353.58701129411764; R²=0.6748265150247688
+Deployment,loads saved model artifacts,PASS,INFO,Reference found
+Deployment,references Phase 4 model data,PASS,INFO,Reference found
+Deployment,references Phase 6 metrics,PASS,INFO,Reference found
+Deployment,uses Streamlit,PASS,INFO,Reference found
+Deployment,no model fitting in app source,PASS,INFO,No .fit() call found.
+Project artifacts,Phase 3 KPI export,PASS,INFO,C:\Users\Asus\OneDrive\Documents\PharmaSmart_AI\reports\audit\phase3_overall_kpis.csv
+Project artifacts,Phase 3 monthly export,PASS,INFO,C:\Users\Asus\OneDrive\Documents\PharmaSmart_AI\reports\audit\phase3_monthly_demand_inventory.csv
+Project artifacts,Phase 4 feature manifest,PASS,INFO,C:\Users\Asus\OneDrive\Documents\PharmaSmart_AI\reports\audit\phase4_feature_manifest.csv
+Project artifacts,Phase 5 summary,PASS,INFO,C:\Users\Asus\OneDrive\Documents\PharmaSmart_AI\reports\phase_summaries\phase5_summary.md
+Project artifacts,Phase 6 summary,PASS,INFO,C:\Users\Asus\OneDrive\Documents\PharmaSmart_AI\reports\phase_summaries\phase6_summary.md

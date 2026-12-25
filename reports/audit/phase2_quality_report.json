@@ -1,0 +1,106 @@
+{
+  "project": "PharmaSmart AI",
+  "phase": 2,
+  "generated_at_utc": "2026-12-18T09:27:41.923256+00:00",
+  "raw_directory": "C:\\Users\\Asus\\OneDrive\\Documents\\PharmaSmart_AI\\data\\raw",
+  "processed_directory": "C:\\Users\\Asus\\OneDrive\\Documents\\PharmaSmart_AI\\data\\processed",
+  "tables": [
+    {
+      "table": "data_dictionary.csv",
+      "rows": 142,
+      "columns": 6,
+      "duplicate_full_rows": 0,
+      "memory_mb": 0.05
+    },
+    {
+      "table": "dim_calendar.csv",
+      "rows": 731,
+      "columns": 13,
+      "duplicate_full_rows": 0,
+      "memory_mb": 0.19
+    },
+    {
+      "table": "dim_sku.csv",
+      "rows": 60,
+      "columns": 16,
+      "duplicate_full_rows": 0,
+      "memory_mb": 0.03
+    },
+    {
+      "table": "dim_supplier.csv",
+      "rows": 8,
+      "columns": 6,
+      "duplicate_full_rows": 0,
+      "memory_mb": 0.0
+    },
+    {
+      "table": "dim_warehouse.csv",
+      "rows": 5,
+      "columns": 10,
+      "duplicate_full_rows": 0,
+      "memory_mb": 0.0
+    },
+    {
+      "table": "dim_sku_warehouse.csv",
+      "rows": 300,
+      "columns": 14,
+      "duplicate_full_rows": 0,
+      "memory_mb": 0.19
+    },
+    {
+      "table": "fact_events.csv",
+      "rows": 60,
+      "columns": 12,
+      "duplicate_full_rows": 0,
+      "memory_mb": 0.02
+    },
+    {
+      "table": "fact_inventory_daily.csv",
+      "rows": 219300,
+      "columns": 49,
+      "duplicate_full_rows": 0,
+      "memory_mb": 178.56
+    },
+    {
+      "table": "fact_purchase_orders.csv",
+      "rows": 7612,
+      "columns": 22,
+      "duplicate_full_rows": 0,
+      "memory_mb": 3.84
+    }
+  ],
+  "schema_failures": [],
+  "key_check_failures": [],
+  "reconciliation_checks": [
+    {
+      "check": "inventory stock balance",
+      "rows_tested": 219300,
+      "failed_rows": 0,
+      "pass_rate_pct": 100.0,
+      "details": "closing_stock = opening_stock + receipts_qty - issued_qty - expiry writeoff - cold-chain loss"
+    },
+    {
+      "check": "demand fulfilment balance",
+      "rows_tested": 219300,
+      "failed_rows": 0,
+      "pass_rate_pct": 100.0,
+      "details": "demand_qty = issued_qty + unfulfilled_qty"
+    },
+    {
+      "check": "stockout flag consistency",
+      "rows_tested": 219300,
+      "failed_rows": 0,
+      "pass_rate_pct": 100.0,
+      "details": "stockout_flag should equal 1 when unfulfilled_qty > 0"
+    },
+    {
+      "check": "purchase order quantity balance",
+      "rows_tested": 7485,
+      "failed_rows": 0,
+      "pass_rate_pct": 100.0,
+      "details": "ordered_qty = received_qty + short_shipped_qty"
+    }
+  ],
+  "type_conversion_errors": [],
+  "note": "Outliers and missing values are reported, not automatically removed or imputed."
+}

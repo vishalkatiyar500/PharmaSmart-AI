@@ -1,0 +1,10 @@
+feature,exclusion_reason
+abc_class,Excluded: full-period classification provenance not established
+xyz_class,Excluded: full-period demand-variability classification
+abc_xyz_segment,Excluded: derived from ABC/XYZ classifications
+demand_cv_weekly,Excluded: full-period demand variability leakage risk
+base_daily_demand_units,Excluded: simulation-generation baseline parameter; not a normal operational observation
+inventory_policy,Excluded: classification/policy provenance not established
+recommended_strategy,Excluded: rule-derived strategy; provenance not established
+recommended_action,Excluded: rule-derived action may encode target logic
+supplier_disruption_flag,Excluded: event timestamp/availability at end of day T not independently verified

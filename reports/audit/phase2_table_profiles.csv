@@ -1,0 +1,10 @@
+table,rows,columns,duplicate_full_rows,memory_mb
+data_dictionary.csv,142,6,0,0.05
+dim_calendar.csv,731,13,0,0.19
+dim_sku.csv,60,16,0,0.03
+dim_supplier.csv,8,6,0,0.0
+dim_warehouse.csv,5,10,0,0.0
+dim_sku_warehouse.csv,300,14,0,0.19
+fact_events.csv,60,12,0,0.02
+fact_inventory_daily.csv,219300,49,0,178.56
+fact_purchase_orders.csv,7612,22,0,3.84
