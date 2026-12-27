@@ -76,25 +76,25 @@ flowchart LR
 PharmaSmart AI includes an interactive Streamlit dashboard with seven analytical modules.
 
 ### 1. Executive Overview
-![Executive Overview](docs/screenshots/executive_overview.png)
+![Executive Overview](docs/screenshots/executive_overview.jpg)
 
 ### 2. Stockout Risk
-![Stockout Risk](docs/screenshots/stockout_risk.png)
+![Stockout Risk](docs/screenshots/stockout_risk.jpg)
 
 ### 3. Unfulfilled Demand
-![Unfulfilled Demand](docs/screenshots/unfulfilled_demand.png)
+![Unfulfilled Demand](docs/screenshots/unfulfilled_demand.jpg)
 
 ### 4. Next-Day Demand Forecast
-![Demand Forecast](docs/screenshots/demand_forecast.png)
+![Demand Forecast](docs/screenshots/demand_forecast.jpg)
 
 ### 5. SKU & Warehouse Analytics
-![SKU and Warehouse](docs/screenshots/sku_warehouse.png)
+![SKU and Warehouse](docs/screenshots/sku_warehouse.jpg)
 
 ### 6. Supplier Scorecard
-![Supplier Scorecard](docs/screenshots/supplier_scorecard.png)
+![Supplier Scorecard](docs/screenshots/supplier_scorecard.jpg)
 
 ### 7. Model Performance
-![Model Performance](docs/screenshots/model_performance.png)
+![Model Performance](docs/screenshots/model_performance.jpg)
 
 
 ## 🎯 Business Problem
