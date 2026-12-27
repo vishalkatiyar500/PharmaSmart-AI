@@ -296,9 +296,10 @@ Three high-severity potential feature-timing concerns were identified and need v
 
 ## 👨‍💻 Author
 
-**Vishal Katiyar** · MBA, Business Analytics
-[GitHub](https://github.com/vishalkatiyar500) · [Project Repository](https://github.com/vishalkatiyar500/PharmaSmart-AI)
+**Vishal Katiyar**  
+MBA (Business Analytics), University of Hyderabad  
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishalkatiyar500)
 <div align="center">
 
 **Turning Inventory Data into Predictive Insights**
